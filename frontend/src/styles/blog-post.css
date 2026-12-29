@@ -1,0 +1,28 @@
+/* Keep article copy bright against the site's existing navy background. */
+.vlogs-page .blog-article-excerpt,
+.vlogs-page .blog-article-content {
+  color: #edf2f8;
+}
+
+.vlogs-page .blog-article-content :where(p, li, blockquote, td, th) {
+  color: inherit;
+}
+
+.vlogs-page .blog-article-content :where(h1, h2, h3, h4, h5, h6, strong, b) {
+  color: #fff;
+}
+
+/* A continuous rule makes the transition to recommendations easy to see. */
+.vlogs-page .related-blogs-section {
+  border-top: 2px solid #d94a63;
+  padding-top: 34px;
+}
+
+.vlogs-page .related-blogs-section::before {
+  top: -2px;
+  width: 92px;
+  height: 2px;
+  border-radius: 0;
+  background: #ff637d;
+  box-shadow: 0 0 12px rgba(255, 76, 108, .35);
+}

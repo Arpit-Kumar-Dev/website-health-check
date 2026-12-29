@@ -1,0 +1,526 @@
+/* The homepage's spatial theme. Scoped so the rest of Website Health Check keeps its layout. */
+.ap-home.ap-futuristic {
+  --ap-future-line: rgba(111, 179, 240, .15);
+  --ap-future-muted: #a2b5cf;
+  position: relative;
+  isolation: isolate;
+  background: #060b18 !important;
+  color: #edf5ff;
+}
+.ap-home.ap-futuristic > main { position: relative; z-index: 1; }
+.ap-home.ap-futuristic .site-header {
+  z-index: 60;
+  background: rgba(6, 11, 24, .8);
+  border-bottom-color: rgba(131, 182, 241, .13);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+.ap-home.ap-futuristic .site-nav-inner { min-height: 86px; }
+.ap-home.ap-futuristic .site-nav-inner .brand-mark,
+.ap-home.ap-futuristic .site-footer .brand-mark {
+  border-color: rgba(98, 226, 246, .3);
+  background: linear-gradient(145deg, rgba(56, 172, 226, .16), rgba(71, 108, 200, .05));
+  box-shadow: inset 0 0 12px rgba(81, 205, 255, .05), 0 0 22px rgba(8, 188, 227, .06);
+}
+.ap-home.ap-futuristic .site-desktop-nav > a.is-current { color: #86eaff; }
+.ap-home.ap-futuristic .site-desktop-nav > a.is-current::after { width: 18px; height: 2px; border-radius: 1px; background: #55d9f9; box-shadow: 0 0 10px #36bfd5; transform: translateX(-50%); }
+.ap-home.ap-futuristic .site-audit-link { min-height: 44px; border-radius: 8px 999px 999px 8px; border-color: rgba(117, 214, 255, .3); background: linear-gradient(110deg, #276bf1, #088fae); box-shadow: inset 0 1px 0 rgba(218, 249, 255, .16), 0 4px 22px rgba(20, 109, 251, .19); }
+.ap-home.ap-futuristic .site-menu-toggle { min-height: 44px; width: 44px; flex-basis: 44px; background: rgba(20, 39, 65, .7); border-color: rgba(118, 191, 244, .25); }
+.ap-home.ap-futuristic .site-mobile-nav { background: rgba(7, 15, 31, .98); }
+
+/* A wide, calm foreground against the moving space behind it. */
+.ap-home.ap-futuristic .ap-hero {
+  grid-template-columns: 1.06fr 1fr;
+  gap: 56px;
+  min-height: 735px;
+  padding-top: 96px;
+  padding-bottom: 134px;
+  perspective: 1400px;
+}
+.ap-home.ap-futuristic .ap-hero-orb { display: none; }
+.ap-home.ap-futuristic .ap-hero-copy { z-index: 4; padding-bottom: 0; }
+.ap-home.ap-futuristic .ap-eyebrow {
+  gap: 10px;
+  border: 1px solid rgba(89, 204, 235, .22);
+  border-radius: 999px;
+  padding: 8px 13px 8px 11px;
+  background: linear-gradient(110deg, rgba(24, 122, 155, .14), rgba(29, 63, 106, .08));
+  color: #94dcec;
+  font-size: 9px;
+  letter-spacing: .16em;
+  box-shadow: inset 0 1px 0 rgba(195, 239, 255, .04);
+}
+.ap-home.ap-futuristic .ap-eyebrow .ap-status-dot { width: 5px; height: 5px; background: #69e6e7; box-shadow: 0 0 11px rgba(98, 231, 246, .6); }
+.ap-home.ap-futuristic .ap-hero h1 {
+  max-width: 680px;
+  margin: 27px 0 25px;
+  color: #f3f6ff;
+  font-size: clamp(58px, 5.5vw, 79px);
+  font-weight: 600;
+  line-height: 1.06;
+  letter-spacing: -.071em;
+}
+.ap-home.ap-futuristic .ap-hero h1 > .ap-hero-line { display: block; background: none; color: #f3f6ff; -webkit-text-fill-color: currentColor; }
+.ap-home.ap-futuristic .ap-hero h1 > .ap-hero-line:last-child {
+  padding-bottom: .08em;
+  margin-bottom: -.08em;
+  background: linear-gradient(105deg, #72e9f1 0%, #5aafff 53%, #a3a5fc 100%);
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(0 0 27px rgba(59, 159, 246, .15));
+}
+.ap-home.ap-futuristic .ap-hero-line { overflow: hidden; }
+.ap-home.ap-futuristic .ap-hero-line > span { display: inline-block; }
+.ap-home.ap-futuristic .ap-hero h1 > .ap-hero-line-accent { background: none; filter: none; }
+.ap-home.ap-futuristic .ap-hero-line-accent > span { background: linear-gradient(105deg, #72e9f1 0%, #5aafff 53%, #a3a5fc 100%); color: transparent; -webkit-text-fill-color: transparent; -webkit-background-clip: text; background-clip: text; filter: drop-shadow(0 0 27px rgba(59, 159, 246, .15)); }
+.ap-home.ap-futuristic .ap-hero-copy > p { max-width: 470px; color: #a7bbd4; font-size: 15px; line-height: 1.9; }
+.ap-home.ap-futuristic .ap-audit-form { max-width: 545px; margin-top: 28px; }
+.ap-home.ap-futuristic .ap-audit-form > label { margin-bottom: 10px; color: #b5c7df; font-size: 11px; font-weight: 500; }
+.ap-home.ap-futuristic .ap-url-control {
+  min-height: 66px;
+  border: 1px solid rgba(103, 168, 221, .3);
+  border-radius: 12px 999px 999px 12px;
+  padding: 7px 7px 7px 16px;
+  background: rgba(9, 20, 39, .86);
+  box-shadow: 0 0 0 5px rgba(113, 188, 248, .025), 0 12px 34px rgba(0, 0, 0, .17), inset 0 1px 0 rgba(177, 224, 255, .04);
+  backdrop-filter: blur(14px);
+}
+.ap-home.ap-futuristic .ap-url-control:focus-within { border-color: #56c2ea; box-shadow: 0 0 0 4px rgba(58, 195, 240, .1), 0 0 32px rgba(36, 130, 241, .12); }
+.ap-home.ap-futuristic .ap-url-control > svg { color: #7ca5c9; }
+.ap-home.ap-futuristic .ap-url-control input { min-height: 44px; font-size: 11px; }
+.ap-home.ap-futuristic .ap-url-control input::placeholder { color: #a0b3cc; }
+.ap-home.ap-futuristic .ap-button {
+  position: relative;
+  overflow: hidden;
+  min-height: 48px;
+  padding: 13px 20px;
+  border: 1px solid rgba(136, 223, 255, .45);
+  border-radius: 8px;
+  background: linear-gradient(110deg, #2b70f3 0%, #087faf 66%, #098ea4 100%);
+  box-shadow: inset 0 1px 0 rgba(208, 246, 255, .25), 0 0 26px rgba(24, 136, 246, .22), 0 7px 18px rgba(0, 0, 0, .15);
+  color: #fff;
+  font-size: 11px;
+}
+.ap-home.ap-futuristic .ap-button::after { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(110deg, transparent 22%, rgba(223, 254, 255, .17) 48%, transparent 70%); transform: translateX(-125%); content: ""; }
+.ap-home.ap-futuristic .ap-button:hover { filter: brightness(1.14); box-shadow: inset 0 1px 0 rgba(208, 246, 255, .3), 0 0 36px rgba(24, 136, 246, .35); }
+.ap-home.ap-futuristic .ap-button:hover::after { transform: translateX(125%); transition: transform .65s ease; }
+.ap-home.ap-futuristic .ap-url-control > .ap-button,
+.ap-home.ap-futuristic .ap-bottom-cta .ap-button { border-radius: 8px 999px 999px 8px; padding-right: 24px; }
+.ap-home.ap-futuristic .ap-hero-note { gap: 15px; margin-top: 17px; color: #95a9c3; font-size: 9px; }
+.ap-home.ap-futuristic .ap-hero-note svg { color: #76dbe5; }
+.ap-home.ap-futuristic .ap-how-link { min-height: 44px; margin-top: 23px; color: #a3bad6; font-size: 11px; }
+.ap-home.ap-futuristic .ap-how-link > span { width: 29px; height: 29px; border-color: rgba(116, 190, 236, .3); color: #84def7; background: rgba(18, 52, 75, .3); }
+
+/* The report floats inside a softly lit orbital frame. */
+.ap-home.ap-futuristic .ap-preview-wrap { z-index: 2; max-width: 550px; padding-top: 10px; perspective: 1400px; }
+.ap-home.ap-futuristic .ap-preview-glow { inset: -80px -75px; background: radial-gradient(ellipse at 58% 45%, rgba(41, 159, 240, .14), rgba(55, 82, 188, .035) 50%, transparent 72%); filter: blur(30px); }
+.ap-home.ap-futuristic .ap-report-shell { position: relative; z-index: 2; transform-style: preserve-3d; transform-origin: center; }
+.ap-home.ap-futuristic .ap-report {
+  border-color: rgba(122, 198, 245, .36);
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(17, 37, 64, .9), rgba(9, 21, 41, .92) 62%, rgba(14, 29, 53, .94));
+  box-shadow: 0 30px 90px rgba(0, 0, 0, .48), 0 0 0 5px rgba(117, 192, 254, .025), 0 0 48px rgba(28, 132, 232, .12), inset 0 1px 0 rgba(190, 234, 255, .17);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+}
+.ap-home.ap-futuristic .ap-report::after { position: absolute; inset: 0; z-index: 4; pointer-events: none; border-radius: inherit; background: linear-gradient(118deg, rgba(170, 233, 255, .045), transparent 36%, transparent 75%, rgba(79, 134, 243, .025)); content: ""; }
+.ap-home.ap-futuristic .ap-report-scan-light { position: absolute; z-index: 0; top: -150px; left: 0; width: 100%; height: 150px; pointer-events: none; border-bottom: 1px solid rgba(96, 233, 255, .3); background: linear-gradient(transparent, rgba(91, 224, 255, .035)); opacity: 0; }
+.ap-home.ap-futuristic .ap-report-chrome { position: relative; z-index: 1; height: 42px; border-bottom-color: rgba(117, 182, 227, .14); background: rgba(26, 48, 75, .46); }
+.ap-home.ap-futuristic .ap-window-dots > i { width: 5px; height: 5px; background: #466682; box-shadow: 0 0 6px rgba(88, 155, 201, .05); }
+.ap-home.ap-futuristic .ap-window-dots > i:nth-child(2) { background: #4c7a9b; }
+.ap-home.ap-futuristic .ap-window-dots > i:nth-child(3) { background: #67bbc9; }
+.ap-home.ap-futuristic .ap-report-chrome > span:not(.ap-demo-label) { color: #acc2d9; }
+.ap-home.ap-futuristic .ap-report-chrome .ap-demo-label { color: #a8c4de; font-size: 7px; letter-spacing: .11em; }
+.ap-home.ap-futuristic .ap-report-content { position: relative; z-index: 1; padding: 23px 23px 18px; }
+.ap-home.ap-futuristic .ap-mini-label { color: #94b5d1; font-size: 7px; letter-spacing: .13em; }
+.ap-home.ap-futuristic .ap-report-heading h2 { margin-top: 8px; font-size: 25px; font-weight: 500; letter-spacing: -.045em; }
+.ap-home.ap-futuristic .ap-device-switch { border-color: rgba(115, 186, 232, .19); border-radius: 9px; padding: 3px; background: rgba(5, 14, 30, .62); }
+.ap-home.ap-futuristic .ap-device-switch > button { width: 38px; height: 38px; color: #93b1cc; }
+.ap-home.ap-futuristic .ap-device-switch > button > span { border-color: rgba(101, 211, 244, .25); border-radius: 6px; background: linear-gradient(140deg, rgba(43, 114, 173, .36), rgba(29, 88, 142, .22)); }
+.ap-home.ap-futuristic .ap-device-switch > button.active { color: #a1eff9; }
+.ap-home.ap-futuristic .ap-score-ring circle { stroke: rgba(96, 165, 204, .14); stroke-width: 4; }
+.ap-home.ap-futuristic .ap-score-ring .ap-ring-fill { stroke: #69e0db; filter: drop-shadow(0 0 6px rgba(69, 212, 221, .32)); }
+.ap-home.ap-futuristic .ap-score-ring strong { color: #a4eeec; font-weight: 500; }
+.ap-home.ap-futuristic .ap-score.is-warning .ap-ring-fill { stroke: #efc780; filter: drop-shadow(0 0 5px rgba(230, 186, 103, .18)); }
+.ap-home.ap-futuristic .ap-score.is-warning .ap-score-ring strong { color: #f1d399; }
+.ap-home.ap-futuristic .ap-score > span { color: #b2c8df; }
+.ap-home.ap-futuristic .ap-vitals { border-color: rgba(108, 182, 229, .19); border-radius: 10px; padding: 13px; background: rgba(13, 34, 56, .55); }
+.ap-home.ap-futuristic .ap-panel-heading { color: #c5d7ec; }
+.ap-home.ap-futuristic .ap-panel-heading > span:last-child:not(.ap-positive) { color: #93afcc; }
+.ap-home.ap-futuristic .ap-positive { border-color: rgba(109, 224, 216, .2); background: rgba(66, 191, 181, .05); color: #9be1d9; }
+.ap-home.ap-futuristic .ap-vital-grid > div > span { color: #9db6d0; }
+.ap-home.ap-futuristic .ap-vital-grid strong { color: #edf6ff; font-size: 21px; }
+.ap-home.ap-futuristic .ap-vital-grid small { color: #acc6de; }
+.ap-home.ap-futuristic .ap-metric-track { height: 2px; background: rgba(75, 145, 185, .16); }
+.ap-home.ap-futuristic .ap-metric-track > i { background: linear-gradient(90deg, #347dcf, #6be4e6); box-shadow: 0 0 9px rgba(97, 218, 236, .3); }
+.ap-home.ap-futuristic .ap-opportunities > div:not(.ap-panel-heading) { border-bottom-color: rgba(100, 164, 212, .13); color: #c0d4ec; }
+.ap-home.ap-futuristic .ap-opportunities small { color: #95aec9; }
+.ap-home.ap-futuristic .ap-issue-icon { border-color: rgba(98, 168, 220, .22); background: rgba(32, 81, 122, .2); color: #a0d6fa; }
+.ap-home.ap-futuristic .ap-impact { border-color: rgba(221, 190, 125, .15); color: #dfc899; background: rgba(220, 183, 104, .045); }
+.ap-home.ap-futuristic .ap-report-bottom { border-top-color: rgba(112, 176, 220, .15); color: #8da9c5; }
+.ap-home.ap-futuristic .ap-report-bottom > span:first-child { color: #97d4ce; }
+.ap-home.ap-futuristic .ap-visual-orbit { position: absolute; z-index: 0; pointer-events: none; left: 50%; top: 49%; width: calc(100% + 144px); aspect-ratio: 1; border: 1px solid rgba(113, 210, 247, .12); border-radius: 50%; transform: translate(-50%, -50%) rotate(-29deg) rotateX(61deg); box-shadow: 0 0 22px rgba(52, 169, 216, .04), inset 0 0 22px rgba(52, 169, 216, .04); }
+.ap-home.ap-futuristic .ap-visual-orbit::before { position: absolute; inset: -7px; border: 1px dashed rgba(113, 210, 247, .1); border-radius: 50%; content: ""; }
+.ap-home.ap-futuristic .ap-visual-orbit::after { position: absolute; top: 13%; right: 13%; width: 5px; height: 5px; border-radius: 50%; background: #83e0f2; box-shadow: 0 0 15px rgba(115, 215, 248, .75); content: ""; }
+.ap-home.ap-futuristic .ap-visual-orbit-two { width: calc(100% + 78px); transform: translate(-50%, -50%) rotate(32deg) rotateX(57deg); opacity: .6; }
+.ap-home.ap-futuristic .ap-orbit-label { position: absolute; z-index: 3; display: flex; align-items: center; gap: 8px; min-height: 33px; border: 1px solid rgba(111, 199, 231, .2); border-radius: 7px; padding: 7px 11px; background: rgba(10, 25, 46, .88); backdrop-filter: blur(15px); color: #afcce2; font-size: 9px; line-height: 1.5; box-shadow: 0 8px 28px rgba(0, 0, 0, .2), inset 0 1px 0 rgba(169, 226, 255, .035); }
+.ap-home.ap-futuristic .ap-orbit-label svg { flex: none; width: 13px; height: 13px; color: #7fcfef; }
+.ap-home.ap-futuristic .ap-orbit-label-top { top: -15px; right: 26px; }
+.ap-home.ap-futuristic .ap-orbit-label-bottom { bottom: -49px; right: 7px; }
+.ap-home.ap-futuristic .ap-preview-note { z-index: 3; left: -29px; bottom: -32px; min-width: 257px; border-color: rgba(123, 202, 238, .31); border-radius: 12px; padding: 14px 16px; background: linear-gradient(125deg, rgba(22, 49, 75, .95), rgba(13, 29, 52, .96)); box-shadow: 0 15px 46px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(184, 230, 255, .06); backdrop-filter: blur(20px); }
+.ap-home.ap-futuristic .ap-preview-note > span { width: 35px; height: 35px; border-color: rgba(109, 228, 223, .22); background: rgba(78, 208, 205, .07); color: #a6eeea; }
+.ap-home.ap-futuristic .ap-preview-note > div { color: #e0f3ff; }
+.ap-home.ap-futuristic .ap-preview-note small { color: #a5bfd8; }
+.ap-home.ap-futuristic .ap-preview-note > svg:last-child { color: #99d5f6; }
+
+/* Hairline structure and translucent surfaces keep the lower page connected. */
+.ap-home.ap-futuristic .ap-capabilities { position: relative; border-color: var(--ap-future-line); background: linear-gradient(90deg, rgba(12, 26, 48, .6), rgba(12, 31, 51, .45), rgba(12, 26, 48, .6)); backdrop-filter: blur(13px); }
+.ap-home.ap-futuristic .ap-capabilities::before { position: absolute; top: -1px; left: 19%; width: 24%; height: 1px; background: linear-gradient(90deg, transparent, rgba(103, 220, 247, .58), transparent); content: ""; }
+.ap-home.ap-futuristic .ap-capabilities > .ap-container { min-height: 104px; }
+.ap-home.ap-futuristic .ap-capabilities > .ap-container > span { color: #9fb5cf; font-size: 8px; letter-spacing: .17em; }
+.ap-home.ap-futuristic .ap-capabilities > .ap-container > div > span { color: #c5d8ed; font-size: 12px; }
+.ap-home.ap-futuristic .ap-capabilities svg { color: #86cce9; stroke-width: 1.4; }
+.ap-home.ap-futuristic .ap-section { position: relative; padding-top: 116px; padding-bottom: 116px; }
+.ap-home.ap-futuristic .ap-section-kicker { color: #89d4e5; font-size: 9px; letter-spacing: .18em; }
+.ap-home.ap-futuristic .ap-section-kicker::before { display: inline-block; width: 21px; height: 1px; background: linear-gradient(90deg, #75def1, rgba(117, 222, 241, .15)); content: ""; }
+.ap-home.ap-futuristic .ap-section h2 { margin-top: 19px; color: #eef5ff; font-size: 46px; font-weight: 500; line-height: 1.17; letter-spacing: -.057em; }
+.ap-home.ap-futuristic .ap-section-intro { gap: 70px; margin-bottom: 45px; }
+.ap-home.ap-futuristic .ap-section-intro h2 > span { color: #8baccb; }
+.ap-home.ap-futuristic .ap-section-intro > p { max-width: 350px; color: var(--ap-future-muted); font-size: 13px; }
+.ap-home.ap-futuristic .ap-check-grid { gap: 22px; }
+.ap-home.ap-futuristic .ap-check-card { overflow: hidden; min-height: 290px; border-color: rgba(111, 173, 219, .2); border-radius: 14px; padding: 31px 32px 25px; background: linear-gradient(125deg, rgba(17, 34, 57, .81), rgba(8, 19, 36, .77)); box-shadow: inset 0 1px 0 rgba(162, 213, 251, .04); backdrop-filter: blur(12px); transition: border-color .3s, background .3s, box-shadow .3s; }
+.ap-home.ap-futuristic .ap-check-card::before { position: absolute; pointer-events: none; inset: 0; background: radial-gradient(350px circle at var(--ap-card-x, 95%) var(--ap-card-y, 0%), rgba(81, 180, 226, .085), transparent 70%); content: ""; }
+.ap-home.ap-futuristic .ap-check-card::after { position: absolute; right: 22px; top: -1px; width: 60px; height: 1px; background: linear-gradient(90deg, transparent, rgba(143, 222, 250, .6), transparent); content: ""; transition: width .3s, opacity .3s; opacity: .45; }
+.ap-home.ap-futuristic .ap-check-card:hover { border-color: rgba(115, 210, 245, .4); background: linear-gradient(125deg, rgba(20, 46, 73, .9), rgba(9, 22, 41, .82)); box-shadow: 0 20px 40px rgba(0, 0, 0, .17), inset 0 1px 0 rgba(162, 213, 251, .06), 0 0 26px rgba(46, 153, 220, .045); }
+.ap-home.ap-futuristic .ap-check-card:hover::after { width: 110px; opacity: 1; }
+.ap-home.ap-futuristic .ap-check-icon { width: 46px; height: 46px; border-color: rgba(116, 200, 244, .27); border-radius: 12px; background: linear-gradient(135deg, rgba(57, 130, 201, .19), rgba(42, 104, 178, .035)); color: #a0d4ff; box-shadow: inset 0 1px 0 rgba(169, 226, 255, .04); }
+.ap-home.ap-futuristic .ap-check-card:nth-child(2) .ap-check-icon { color: #87e2e8; border-color: rgba(104, 214, 219, .26); background: rgba(35, 163, 172, .06); }
+.ap-home.ap-futuristic .ap-check-card:nth-child(3) .ap-check-icon { color: #bbb9ef; border-color: rgba(151, 146, 222, .25); background: rgba(106, 101, 191, .08); }
+.ap-home.ap-futuristic .ap-check-card:nth-child(4) .ap-check-icon { color: #a1dfdb; border-color: rgba(112, 210, 203, .24); background: rgba(83, 181, 172, .06); }
+.ap-home.ap-futuristic .ap-check-index { color: #91aac6; font-size: 9px; }
+.ap-home.ap-futuristic .ap-check-card h3 { margin-bottom: 12px; color: #e8f3ff; font-size: 21px; font-weight: 500; letter-spacing: -.035em; }
+.ap-home.ap-futuristic .ap-check-card p { color: #a7bad2; font-size: 12px; }
+.ap-home.ap-futuristic .ap-check-detail { border-top-color: rgba(112, 174, 219, .16); color: #92bddb; font-size: 10px; }
+.ap-home.ap-futuristic .ap-check-detail > svg { color: #9ed9ed; }
+.ap-home.ap-futuristic .ap-workflow-section { position: relative; border-color: rgba(109, 173, 225, .15); background: radial-gradient(ellipse 70% 100% at 50% 50%, rgba(26, 72, 117, .12), transparent 85%), rgba(8, 18, 34, .5); }
+.ap-home.ap-futuristic .ap-workflow-section::before { position: absolute; top: -1px; left: 35%; width: 30%; height: 1px; background: linear-gradient(90deg, transparent, rgba(98, 207, 244, .3), transparent); content: ""; }
+.ap-home.ap-futuristic .ap-workflow-section .ap-section { padding-top: 100px; padding-bottom: 38px; }
+.ap-home.ap-futuristic .ap-centered-heading { max-width: 800px; }
+.ap-home.ap-futuristic .ap-centered-heading h2 { font-size: 41px; }
+.ap-home.ap-futuristic .ap-centered-heading > p { color: #a2b6d0; }
+.ap-home.ap-futuristic .ap-workflow-grid { position: relative; gap: 54px; margin-top: 61px; }
+.ap-home.ap-futuristic .ap-workflow-beam { position: absolute; z-index: 0; pointer-events: none; top: 31px; left: 50px; right: 50px; height: 1px; transform-origin: left center; background: linear-gradient(90deg, rgba(76, 173, 226, .08), rgba(115, 217, 243, .3), rgba(76, 173, 226, .08)); }
+.ap-home.ap-futuristic .ap-workflow-step { position: relative; z-index: 1; }
+.ap-home.ap-futuristic .ap-step-top > span { color: #8db6d6; font-size: 11px; }
+.ap-home.ap-futuristic .ap-step-top > div { width: 63px; height: 63px; border-color: rgba(116, 193, 235, .3); border-radius: 16px; background: linear-gradient(130deg, rgba(30, 74, 114, .6), rgba(13, 30, 54, .8)); color: #a8e3f6; box-shadow: inset 0 1px 0 rgba(184, 232, 255, .08), 0 0 30px rgba(35, 130, 192, .06); }
+.ap-home.ap-futuristic .ap-step-arrow { color: #497896; }
+.ap-home.ap-futuristic .ap-workflow-step h3 { color: #e1f0ff; font-size: 18px; font-weight: 500; }
+.ap-home.ap-futuristic .ap-workflow-step > p { color: #a2b8d1; }
+.ap-home.ap-futuristic .ap-workflow-note { border-top-color: var(--ap-future-line); padding-top: 25px; margin-top: 57px; }
+.ap-home.ap-futuristic .ap-workflow-note > p { color: #99b2ce; }
+.ap-home.ap-futuristic .ap-workflow-note > a { min-height: 44px; color: #9ad9f3; }
+.ap-home.ap-futuristic .ap-audience { gap: 110px; border-bottom: 1px solid var(--ap-future-line); }
+.ap-home.ap-futuristic .ap-audience > div:first-child > p,
+.ap-home.ap-futuristic .ap-faq > div:first-child > p { color: #a1b6cf; font-size: 13px; }
+.ap-home.ap-futuristic .ap-text-link { min-height: 44px; color: #94d8f5; }
+.ap-home.ap-futuristic .ap-audience-row { gap: 22px; padding-top: 24px; padding-bottom: 24px; border-color: var(--ap-future-line); }
+.ap-home.ap-futuristic .ap-audience-row > span { margin-top: 4px; color: #80b3cf; }
+.ap-home.ap-futuristic .ap-audience-row:first-child { padding-top: 2px; }
+.ap-home.ap-futuristic .ap-audience-row h3 { color: #e1edf9; font-size: 17px; font-weight: 500; }
+.ap-home.ap-futuristic .ap-audience-row p { color: #9fb6ce; }
+.ap-home.ap-futuristic .ap-audience-row > svg { color: #80afc7; }
+.ap-home.ap-futuristic .ap-faq { gap: 105px; }
+.ap-home.ap-futuristic .ap-faq-item { border-color: rgba(111, 178, 226, .2); }
+.ap-home.ap-futuristic .ap-faq-item > h3 > button { min-height: 75px; color: #bcd0e6; font-size: 13px; }
+.ap-home.ap-futuristic .ap-faq-item.is-open > h3 > button { color: #e6f5ff; }
+.ap-home.ap-futuristic .ap-faq-item.is-open > h3 svg { color: #9de3f7; }
+.ap-home.ap-futuristic .ap-faq-item > div > p { color: #a1b7d1; font-size: 12px; }
+.ap-home.ap-futuristic .ap-bottom-cta { margin-bottom: 100px; border-color: rgba(120, 201, 242, .3); border-radius: 18px; padding: 72px 30px 65px; background: radial-gradient(ellipse at 50% 120%, rgba(32, 121, 178, .25), transparent 58%), linear-gradient(130deg, rgba(17, 40, 68, .76), rgba(7, 18, 36, .92) 60%, rgba(14, 34, 57, .75)); box-shadow: inset 0 1px 0 rgba(196, 237, 255, .07), 0 25px 80px rgba(0, 0, 0, .2); backdrop-filter: blur(16px); }
+.ap-home.ap-futuristic .ap-bottom-cta::before { position: absolute; top: 0; left: 25%; width: 50%; height: 1px; background: linear-gradient(90deg, transparent, #8adff7, transparent); content: ""; }
+.ap-home.ap-futuristic .ap-bottom-cta h2 { margin-top: 21px; margin-bottom: 19px; font-size: 55px; font-weight: 500; letter-spacing: -.06em; line-height: 1.13; }
+.ap-home.ap-futuristic .ap-bottom-cta h2 > span { background: linear-gradient(110deg, #82e5eb, #69abff 85%); color: transparent; -webkit-background-clip: text; background-clip: text; }
+.ap-home.ap-futuristic .ap-bottom-cta p { color: #aac2dc; }
+.ap-home.ap-futuristic .ap-bottom-cta .ap-button { min-height: 51px; padding: 14px 24px; font-size: 12px; }
+.ap-home.ap-futuristic .ap-bottom-cta small { color: #9ab1cb; font-size: 10px; }
+.ap-home.ap-futuristic .ap-cta-orbit { border-color: rgba(115, 194, 229, .13); box-shadow: 0 0 0 50px rgba(112, 188, 224, .025), 0 0 0 100px rgba(112, 188, 224, .015); }
+.ap-home.ap-futuristic .site-footer { position: relative; z-index: 1; border-top-color: var(--ap-future-line); background: rgba(4, 10, 23, .77); }
+.ap-home.ap-futuristic .site-footer-bottom { border-top-color: var(--ap-future-line); color: #94a9c4; }
+.ap-home.ap-futuristic .site-footer-about p { color: #a0b6d0; }
+.ap-home.ap-futuristic .site-footer-links a { min-height: 30px; }
+
+.ap-home.ap-futuristic .ap-motion-toggle { position: fixed; z-index: 70; right: 22px; bottom: 22px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 132px; min-height: 44px; border: 1px solid rgba(134, 208, 244, .32); border-radius: 999px; padding: 11px 15px; background: rgba(12, 27, 47, .9); color: #cee9f6; backdrop-filter: blur(16px); box-shadow: 0 5px 24px rgba(0, 0, 0, .25), inset 0 1px 0 rgba(189, 234, 255, .07); font-size: 10px; line-height: 1.5; cursor: pointer; transition: background .2s, border-color .2s; }
+.ap-home.ap-futuristic .ap-motion-toggle > svg { width: 13px; height: 13px; flex: none; color: #95e3f3; }
+.ap-home.ap-futuristic .ap-motion-toggle:hover { border-color: rgba(150, 227, 255, .6); background: rgba(20, 45, 71, .96); }
+.ap-home.ap-futuristic .ap-scroll-progress { position: fixed; z-index: 90; top: 0; left: 0; right: 0; height: 2px; pointer-events: none; transform-origin: left center; background: linear-gradient(90deg, #2c80f8, #6ce3ef, #9998f0); box-shadow: 0 0 10px rgba(93, 218, 245, .4); }
+
+@keyframes ap-future-report-scan { 0%, 14% { opacity: 0; transform: translateY(0); } 20% { opacity: .75; } 62% { opacity: .75; } 70%, 100% { opacity: 0; transform: translateY(730px); } }
+@keyframes ap-future-orbit-detail { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: no-preference) {
+  .ap-home.ap-futuristic:not([data-motion-paused="true"]) .ap-report-scan-light { animation: ap-future-report-scan 10s ease-in-out infinite; }
+  .ap-home.ap-futuristic:not([data-motion-paused="true"]) .ap-visual-orbit::before { animation: ap-future-orbit-detail 95s linear infinite; }
+}
+.ap-home.ap-futuristic[data-motion-paused="true"] .ap-report-scan-light,
+.ap-home.ap-futuristic[data-motion-paused="true"] .ap-visual-orbit::before { animation-play-state: paused; }
+.ap-home.ap-futuristic .ap-preview-wrap[data-motion-active="false"] .ap-report-scan-light,
+.ap-home.ap-futuristic .ap-preview-wrap[data-motion-active="false"] .ap-visual-orbit::before { animation-play-state: paused; }
+
+@media (min-width: 1500px) {
+  .ap-home.ap-futuristic .ap-hero { min-height: 790px; gap: 65px; padding-top: 115px; padding-bottom: 155px; }
+  .ap-home.ap-futuristic .ap-hero h1 { font-size: 83px; }
+}
+@media (max-width: 1150px) {
+  .ap-home.ap-futuristic .ap-hero { gap: 36px; min-height: 690px; padding-top: 82px; padding-bottom: 118px; }
+  .ap-home.ap-futuristic .ap-hero h1 { font-size: clamp(55px, 5.7vw, 68px); }
+  .ap-home.ap-futuristic .ap-hero-copy > p { font-size: 14px; }
+  .ap-home.ap-futuristic .ap-url-control { gap: 7px; min-height: 61px; padding: 6px 6px 6px 12px; }
+  .ap-home.ap-futuristic .ap-url-control > svg { width: 17px; }
+  .ap-home.ap-futuristic .ap-url-control input { font-size: 10px; }
+  .ap-home.ap-futuristic .ap-url-control > .ap-button { min-height: 47px; padding: 12px; gap: 8px; font-size: 10px; }
+  .ap-home.ap-futuristic .ap-hero-note { gap: 10px; font-size: 8px; }
+  .ap-home.ap-futuristic .ap-report-content { padding: 20px 17px 16px; }
+  .ap-home.ap-futuristic .ap-report-heading h2 { font-size: 21px; }
+  .ap-home.ap-futuristic .ap-device-switch > button { width: 33px; height: 35px; }
+  .ap-home.ap-futuristic .ap-vital-grid { gap: 9px; }
+  .ap-home.ap-futuristic .ap-vital-grid > div > span { font-size: 6px; }
+  .ap-home.ap-futuristic .ap-preview-note { left: -16px; min-width: 225px; gap: 9px; padding: 12px 13px; }
+  .ap-home.ap-futuristic .ap-preview-note > svg:last-child { width: 15px; margin-left: 0; }
+  .ap-home.ap-futuristic .ap-orbit-label-bottom { bottom: -75px; right: 10px; }
+  .ap-home.ap-futuristic .ap-section { padding-top: 92px; padding-bottom: 92px; }
+  .ap-home.ap-futuristic .ap-section h2 { font-size: 40px; }
+  .ap-home.ap-futuristic .ap-check-card { padding: 27px 26px 23px; }
+  .ap-home.ap-futuristic .ap-check-card h3 { font-size: 19px; }
+  .ap-home.ap-futuristic .ap-audience { gap: 65px; }
+  .ap-home.ap-futuristic .ap-faq { gap: 65px; }
+  .ap-home.ap-futuristic .ap-bottom-cta { margin-bottom: 92px; }
+}
+@media (max-width: 900px) {
+  .ap-home.ap-futuristic .ap-hero { grid-template-columns: 1fr; gap: 77px; padding-top: 72px; padding-bottom: 124px; }
+  .ap-home.ap-futuristic .ap-hero-copy { width: 100%; max-width: 660px; }
+  .ap-home.ap-futuristic .ap-hero h1 { font-size: 78px; line-height: 1.04; }
+  .ap-home.ap-futuristic .ap-hero-copy > p { max-width: 520px; font-size: 15px; }
+  .ap-home.ap-futuristic .ap-audit-form { max-width: 565px; }
+  .ap-home.ap-futuristic .ap-url-control { min-height: 66px; padding: 7px 7px 7px 16px; }
+  .ap-home.ap-futuristic .ap-url-control input { font-size: 12px; }
+  .ap-home.ap-futuristic .ap-url-control > .ap-button { padding: 13px 21px; font-size: 11px; min-height: 49px; }
+  .ap-home.ap-futuristic .ap-hero-note { gap: 17px; font-size: 10px; }
+  .ap-home.ap-futuristic .ap-preview-wrap { max-width: 550px; justify-self: center; }
+  .ap-home.ap-futuristic .ap-report-content { padding: 24px; }
+  .ap-home.ap-futuristic .ap-report-heading h2 { font-size: 26px; }
+  .ap-home.ap-futuristic .ap-device-switch > button { width: 44px; height: 44px; }
+  .ap-home.ap-futuristic .ap-vital-grid > div > span { font-size: 7px; }
+  .ap-home.ap-futuristic .ap-preview-note { left: -17px; bottom: -35px; min-width: 260px; padding: 14px 16px; }
+  .ap-home.ap-futuristic .ap-preview-note > svg:last-child { width: 18px; margin-left: 7px; }
+  .ap-home.ap-futuristic .ap-orbit-label-bottom { bottom: -63px; right: 5px; }
+  .ap-home.ap-futuristic .ap-orbit-label-top { right: 25px; }
+  .ap-home.ap-futuristic .ap-capabilities > .ap-container { padding-top: 27px; padding-bottom: 29px; }
+  .ap-home.ap-futuristic .ap-capabilities > .ap-container > div { justify-content: flex-start; gap: 25px; }
+  .ap-home.ap-futuristic .ap-section-intro { gap: 22px; margin-bottom: 32px; }
+  .ap-home.ap-futuristic .ap-section-intro > p { max-width: 560px; }
+  .ap-home.ap-futuristic .ap-check-grid { gap: 18px; }
+  .ap-home.ap-futuristic .ap-check-card { padding: 25px; }
+  .ap-home.ap-futuristic .ap-check-card h3 { font-size: 18px; }
+  .ap-home.ap-futuristic .ap-workflow-grid { gap: 30px; }
+  .ap-home.ap-futuristic .ap-step-top > div { width: 53px; height: 53px; border-radius: 13px; }
+  .ap-home.ap-futuristic .ap-workflow-step h3 { font-size: 16px; }
+  .ap-home.ap-futuristic .ap-workflow-step > p { font-size: 11px; }
+  .ap-home.ap-futuristic .ap-audience { gap: 40px; }
+  .ap-home.ap-futuristic .ap-audience-row { gap: 15px; }
+  .ap-home.ap-futuristic .ap-audience-row h3 { font-size: 15px; }
+  .ap-home.ap-futuristic .ap-faq { gap: 39px; }
+  .ap-home.ap-futuristic .ap-faq-item > h3 > button { font-size: 12px; }
+  .ap-home.ap-futuristic .ap-bottom-cta { padding-top: 62px; padding-bottom: 58px; }
+  .ap-home.ap-futuristic .ap-bottom-cta h2 { font-size: 48px; }
+}
+@media (max-width: 600px) {
+  .ap-home.ap-futuristic .site-nav-inner { min-height: 74px; }
+  .ap-home.ap-futuristic .ap-hero { gap: 61px; min-height: 0; padding-top: 51px; padding-bottom: 102px; }
+  .ap-home.ap-futuristic .ap-eyebrow { gap: 8px; padding: 7px 10px; font-size: 7px; letter-spacing: .14em; }
+  .ap-home.ap-futuristic .ap-hero h1 { margin: 24px 0 23px; font-size: clamp(43px, 12vw, 68px); line-height: 1.04; letter-spacing: -.071em; }
+  .ap-home.ap-futuristic .ap-hero-copy > p { max-width: 450px; margin-bottom: 24px; color: #adbed5; font-size: 13px; line-height: 1.9; }
+  .ap-home.ap-futuristic .ap-audit-form { margin-top: 25px; }
+  .ap-home.ap-futuristic .ap-audit-form > label { font-size: 10px; }
+  .ap-home.ap-futuristic .ap-url-control { min-height: 62px; gap: 7px; padding: 6px 6px 6px 12px; border-radius: 10px 999px 999px 10px; }
+  .ap-home.ap-futuristic .ap-url-control > svg { width: 16px; }
+  .ap-home.ap-futuristic .ap-url-control input { min-height: 45px; font-size: 10px; }
+  .ap-home.ap-futuristic .ap-url-control > .ap-button { gap: 6px; min-height: 48px; padding: 11px; font-size: 10px; }
+  .ap-home.ap-futuristic .ap-hero-note { gap: 10px; margin-top: 15px; font-size: 8px; }
+  .ap-home.ap-futuristic .ap-how-link { margin-top: 19px; font-size: 10px; }
+  .ap-home.ap-futuristic .ap-how-link > span { width: 28px; height: 28px; }
+  .ap-home.ap-futuristic .ap-preview-wrap { max-width: 440px; padding: 0; }
+  .ap-home.ap-futuristic .ap-report { border-radius: 12px; }
+  .ap-home.ap-futuristic .ap-report-chrome { height: 35px; }
+  .ap-home.ap-futuristic .ap-report-chrome .ap-demo-label { font-size: 6px; letter-spacing: .06em; }
+  .ap-home.ap-futuristic .ap-report-content { padding: 18px 14px 14px; }
+  .ap-home.ap-futuristic .ap-report-heading { gap: 9px; margin-bottom: 17px; }
+  .ap-home.ap-futuristic .ap-mini-label { font-size: 6px; letter-spacing: .05em; }
+  .ap-home.ap-futuristic .ap-report-heading h2 { margin-top: 7px; font-size: 20px; }
+  .ap-home.ap-futuristic .ap-device-switch { gap: 0; padding: 2px; }
+  .ap-home.ap-futuristic .ap-device-switch > button { width: 38px; height: 44px; }
+  .ap-home.ap-futuristic .ap-score-ring strong { font-size: 19px; }
+  .ap-home.ap-futuristic .ap-score > span { font-size: 7px; }
+  .ap-home.ap-futuristic .ap-vitals { border-radius: 8px; padding: 10px; }
+  .ap-home.ap-futuristic .ap-vital-grid { gap: 8px; }
+  .ap-home.ap-futuristic .ap-vital-grid > div > span { font-size: 5.5px; }
+  .ap-home.ap-futuristic .ap-vital-grid strong { font-size: 18px; }
+  .ap-home.ap-futuristic .ap-report-bottom { font-size: 6px; }
+  .ap-home.ap-futuristic .ap-preview-note { left: 9px; bottom: -35px; gap: 8px; min-width: 228px; padding: 12px; border-radius: 9px; }
+  .ap-home.ap-futuristic .ap-preview-note > span { width: 31px; height: 31px; }
+  .ap-home.ap-futuristic .ap-preview-note > div { font-size: 10px; }
+  .ap-home.ap-futuristic .ap-preview-note small { font-size: 7px; }
+  .ap-home.ap-futuristic .ap-preview-note > svg:last-child { width: 15px; margin-left: 0; }
+  .ap-home.ap-futuristic .ap-orbit-label-top { top: -17px; right: 13px; min-height: 30px; padding: 6px 9px; font-size: 8px; }
+  .ap-home.ap-futuristic .ap-orbit-label-bottom { right: 10px; bottom: -77px; min-height: 27px; padding: 5px 9px; border-color: rgba(118, 190, 225, .12); background: rgba(8, 21, 41, .65); color: #9bb8d1; font-size: 8px; }
+  .ap-home.ap-futuristic .ap-orbit-label svg { width: 11px; height: 11px; }
+  .ap-home.ap-futuristic .ap-visual-orbit { width: calc(100% + 75px); opacity: .7; }
+  .ap-home.ap-futuristic .ap-visual-orbit-two { width: calc(100% + 45px); }
+  .ap-home.ap-futuristic .ap-capabilities > .ap-container { gap: 22px; padding-top: 27px; padding-bottom: 29px; }
+  .ap-home.ap-futuristic .ap-capabilities > .ap-container > span { font-size: 8px; }
+  .ap-home.ap-futuristic .ap-capabilities > .ap-container > div { gap: 21px 16px; }
+  .ap-home.ap-futuristic .ap-capabilities > .ap-container > div > span { gap: 9px; font-size: 11px; }
+  .ap-home.ap-futuristic .ap-section { padding-top: 70px; padding-bottom: 70px; }
+  .ap-home.ap-futuristic .ap-section-kicker { gap: 8px; font-size: 7px; letter-spacing: .14em; }
+  .ap-home.ap-futuristic .ap-section-kicker::before { width: 16px; }
+  .ap-home.ap-futuristic .ap-section h2 { margin-top: 18px; font-size: 34px; line-height: 1.2; }
+  .ap-home.ap-futuristic .ap-section-intro { gap: 19px; margin-bottom: 29px; }
+  .ap-home.ap-futuristic .ap-section-intro > p { font-size: 12px; }
+  .ap-home.ap-futuristic .ap-check-grid { gap: 17px; }
+  .ap-home.ap-futuristic .ap-check-card { min-height: 269px; padding: 26px 25px 23px; border-radius: 12px; }
+  .ap-home.ap-futuristic .ap-check-card h3 { font-size: 19px; }
+  .ap-home.ap-futuristic .ap-check-card p { font-size: 12px; }
+  .ap-home.ap-futuristic .ap-check-detail { font-size: 9px; }
+  .ap-home.ap-futuristic .ap-workflow-section .ap-section { padding-top: 66px; padding-bottom: 28px; }
+  .ap-home.ap-futuristic .ap-centered-heading h2 { font-size: 31px; }
+  .ap-home.ap-futuristic .ap-centered-heading > p { font-size: 12px; }
+  .ap-home.ap-futuristic .ap-workflow-grid { gap: 34px; margin-top: 41px; }
+  .ap-home.ap-futuristic .ap-workflow-beam { display: none; }
+  .ap-home.ap-futuristic .ap-step-top > div { width: 54px; height: 54px; border-radius: 13px; }
+  .ap-home.ap-futuristic .ap-step-top > span { font-size: 10px; }
+  .ap-home.ap-futuristic .ap-workflow-step h3 { margin-top: 2px; font-size: 17px; }
+  .ap-home.ap-futuristic .ap-workflow-step > p { font-size: 12px; }
+  .ap-home.ap-futuristic .ap-workflow-note { margin-top: 36px; padding-top: 23px; }
+  .ap-home.ap-futuristic .ap-workflow-note > p { font-size: 10px; }
+  .ap-home.ap-futuristic .ap-audience { gap: 35px; }
+  .ap-home.ap-futuristic .ap-audience > div:first-child > p,
+  .ap-home.ap-futuristic .ap-faq > div:first-child > p { font-size: 12px; }
+  .ap-home.ap-futuristic .ap-audience-row { gap: 17px; padding-top: 23px; padding-bottom: 23px; }
+  .ap-home.ap-futuristic .ap-audience-row h3 { font-size: 16px; }
+  .ap-home.ap-futuristic .ap-audience-row p { font-size: 12px; }
+  .ap-home.ap-futuristic .ap-faq { gap: 19px; }
+  .ap-home.ap-futuristic .ap-faq-item > h3 > button { min-height: 70px; font-size: 12px; }
+  .ap-home.ap-futuristic .ap-bottom-cta { margin-bottom: 70px; padding: 50px 20px 46px; border-radius: 13px; }
+  .ap-home.ap-futuristic .ap-bottom-cta .ap-section-kicker { font-size: 6px; }
+  .ap-home.ap-futuristic .ap-bottom-cta h2 { font-size: 39px; margin: 20px 0 18px; }
+  .ap-home.ap-futuristic .ap-bottom-cta p { font-size: 12px; }
+  .ap-home.ap-futuristic .ap-bottom-cta .ap-button { gap: 10px; min-height: 49px; padding: 13px 18px; font-size: 10px; }
+  .ap-home.ap-futuristic .ap-bottom-cta small { font-size: 8px; }
+  .ap-home.ap-futuristic .site-footer-inner { padding-bottom: 84px; }
+  .ap-home.ap-futuristic .ap-motion-toggle { right: 16px; bottom: 16px; width: 44px; min-width: 44px; height: 44px; padding: 0; border-radius: 50%; justify-content: center; }
+  .ap-home.ap-futuristic .ap-motion-toggle > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+@media (max-width: 360px) {
+  .ap-home.ap-futuristic .ap-url-control { flex-wrap: wrap; gap: 6px; padding: 9px; }
+  .ap-home.ap-futuristic .ap-url-control input { width: calc(100% - 30px); font-size: 11px; }
+  .ap-home.ap-futuristic .ap-url-control > .ap-button { width: 100%; min-height: 47px; font-size: 11px; }
+  .ap-home.ap-futuristic .ap-hero-note { gap: 7px; font-size: 7px; }
+  .ap-home.ap-futuristic .ap-report-content { padding-right: 11px; padding-left: 11px; }
+  .ap-home.ap-futuristic .ap-report-heading h2 { font-size: 18px; }
+  .ap-home.ap-futuristic .ap-device-switch > button { width: 32px; }
+  .ap-home.ap-futuristic .ap-vital-grid > div > span { font-size: 6px; white-space: normal; }
+  .ap-home.ap-futuristic .ap-report-bottom { font-size: 5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ap-home.ap-futuristic .ap-report-scan-light { display: none; }
+  .ap-home.ap-futuristic .ap-check-card:hover { translate: none; }
+  .ap-home.ap-futuristic .ap-button::after { display: none; }
+}
+
+/* Grow with a wide desktop viewport instead of leaving a fixed 1240px island.
+   A length token scales the sample report without changing browser zoom or
+   transforming the page; tablet/mobile keep their existing stacked layout. */
+@media (min-width: 1200px) {
+  .ap-home.ap-futuristic { --ap-desktop-unit: clamp(1px, .0625vw, 1.65px); }
+  .ap-home.ap-futuristic .ap-container { width: 88%; max-width: 2400px; }
+  .ap-home.ap-futuristic .site-nav-inner { width: 88%; max-width: 2400px; min-height: calc(86 * var(--ap-desktop-unit)); padding-inline: 0; gap: calc(30 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .site-nav-inner > .brand { font-size: calc(26 * var(--ap-desktop-unit)); gap: calc(10 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .site-nav-inner .brand-logo { width: calc(48 * var(--ap-desktop-unit)); height: calc(48 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .site-desktop-nav { gap: calc(26 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .site-desktop-nav > a,
+  .ap-home.ap-futuristic .site-signin { font-size: calc(14 * var(--ap-desktop-unit)); min-height: calc(44 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .site-audit-link { font-size: calc(12 * var(--ap-desktop-unit)); min-height: calc(46 * var(--ap-desktop-unit)); padding: calc(11 * var(--ap-desktop-unit)) calc(20 * var(--ap-desktop-unit)); }
+
+  .ap-home.ap-futuristic .ap-hero { gap: clamp(56px, 4vw, 120px); min-height: 760px; padding-top: clamp(72px, 5vw, 140px); padding-bottom: clamp(104px, 6vw, 170px); }
+  .ap-home.ap-futuristic .ap-hero h1 { max-width: none; font-size: clamp(68px, 5.5vw, 144px); }
+  .ap-home.ap-futuristic .ap-eyebrow { font-size: calc(10 * var(--ap-desktop-unit)); padding: .8em 1.3em; }
+  .ap-home.ap-futuristic .ap-hero-copy > p { max-width: 32em; font-size: calc(17 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-audit-form { max-width: calc(560 * var(--ap-desktop-unit)); margin-top: calc(28 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-audit-form > label { font-size: calc(13 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-url-control { min-height: calc(68 * var(--ap-desktop-unit)); padding: calc(7 * var(--ap-desktop-unit)) calc(7 * var(--ap-desktop-unit)) calc(7 * var(--ap-desktop-unit)) calc(16 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-url-control input { font-size: calc(14 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-button { font-size: calc(13 * var(--ap-desktop-unit)); min-height: calc(50 * var(--ap-desktop-unit)); padding: calc(13 * var(--ap-desktop-unit)) calc(22 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-hero-note { font-size: calc(11 * var(--ap-desktop-unit)); gap: calc(15 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-how-link { font-size: calc(13 * var(--ap-desktop-unit)); margin-top: calc(23 * var(--ap-desktop-unit)); }
+
+  .ap-home.ap-futuristic .ap-preview-wrap { max-width: calc(570 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-report-chrome { height: calc(42 * var(--ap-desktop-unit)); padding-inline: calc(17 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-report-chrome > span:not(.ap-demo-label) { font-size: calc(10 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-report-chrome .ap-demo-label,
+  .ap-home.ap-futuristic .ap-mini-label { font-size: calc(8 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-report-content { padding: calc(24 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-report-heading { margin-bottom: calc(20 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-report-heading h2 { font-size: calc(27 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-device-switch > button { width: calc(40 * var(--ap-desktop-unit)); height: calc(40 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-scores { margin-bottom: calc(22 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-score-ring { width: calc(80 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-score-ring strong { font-size: calc(25 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-score > span { font-size: calc(9 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-vitals { padding: calc(14 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-panel-heading { font-size: calc(10 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-panel-heading > span:last-child:not(.ap-positive),
+  .ap-home.ap-futuristic .ap-positive,
+  .ap-home.ap-futuristic .ap-vital-grid > div > span,
+  .ap-home.ap-futuristic .ap-impact { font-size: calc(8 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-vital-grid { margin-top: calc(15 * var(--ap-desktop-unit)); gap: calc(13 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-vital-grid strong { font-size: calc(24 * var(--ap-desktop-unit)); margin-bottom: calc(10 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-vital-grid small { font-size: calc(12 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-opportunities { margin-top: calc(20 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-opportunities > div:not(.ap-panel-heading) { min-height: calc(50 * var(--ap-desktop-unit)); font-size: calc(9 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-opportunities small,
+  .ap-home.ap-futuristic .ap-report-bottom { font-size: calc(8 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-report-bottom { margin-top: calc(13 * var(--ap-desktop-unit)); padding-top: calc(11 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-preview-note { padding: calc(14 * var(--ap-desktop-unit)) calc(16 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-preview-note > div { font-size: calc(12 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-preview-note small { font-size: calc(9 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-orbit-label { font-size: calc(10 * var(--ap-desktop-unit)); }
+
+  .ap-home.ap-futuristic .ap-capabilities > .ap-container { min-height: calc(104 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-capabilities > .ap-container > span { max-width: 17em; font-size: calc(10 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-capabilities > .ap-container > div { max-width: 72%; }
+  .ap-home.ap-futuristic .ap-capabilities > .ap-container > div > span { font-size: calc(14 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-section { padding-block: calc(105 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-section-kicker { font-size: calc(11 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-section h2 { font-size: calc(46 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-section-intro > p { max-width: 30em; font-size: calc(16 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-check-card { padding: calc(32 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-check-card h3 { font-size: calc(23 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-check-card p,
+  .ap-home.ap-futuristic .ap-centered-heading > p,
+  .ap-home.ap-futuristic .ap-workflow-step > p,
+  .ap-home.ap-futuristic .ap-audience > div:first-child > p,
+  .ap-home.ap-futuristic .ap-faq > div:first-child > p,
+  .ap-home.ap-futuristic .ap-audience-row p,
+  .ap-home.ap-futuristic .ap-faq-item > div > p,
+  .ap-home.ap-futuristic .ap-bottom-cta p { font-size: calc(15 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-check-index,
+  .ap-home.ap-futuristic .ap-check-detail,
+  .ap-home.ap-futuristic .ap-workflow-note > p { font-size: calc(11 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-workflow-step h3,
+  .ap-home.ap-futuristic .ap-audience-row h3 { font-size: calc(20 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-faq-item > h3 > button,
+  .ap-home.ap-futuristic .ap-text-link,
+  .ap-home.ap-futuristic .ap-workflow-note > a { font-size: calc(15 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-centered-heading { max-width: calc(900 * var(--ap-desktop-unit)); }
+  .ap-home.ap-futuristic .ap-workflow-step > p { max-width: 28em; }
+  .ap-home.ap-futuristic .site-footer-inner { width: 88%; max-width: 2400px; padding-inline: 0; }
+}

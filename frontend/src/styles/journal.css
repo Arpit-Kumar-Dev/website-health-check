@@ -1,0 +1,112 @@
+.home-journal.home-journal { padding-top: 64px; padding-bottom: 80px; color: #f5f8ff; }
+.home-journal.blog-library { width: calc(100% - 112px); max-width: 1240px; min-height: calc(100dvh - 88px); padding-inline: 0; }
+.home-journal .journal-intro { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; margin-bottom: 30px; }
+.home-journal .journal-word { flex: none; margin: 0; color: #f5f8ff; font-size: clamp(38px, 4vw, 56px); line-height: 1.12; letter-spacing: -.055em; font-weight: 650; }
+.home-journal .journal-word > span { background: linear-gradient(100deg, #70afff, #04bed7); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.home-journal .journal-description { color: #9faec6; font-size: 13px; line-height: 1.8; max-width: 430px; margin: 0; }
+.home-journal .journal-tools { display: grid; grid-template-columns: minmax(200px, 1fr) 210px 210px; gap: 15px; align-items: end; padding: 20px 0; border: 0; border-bottom: 1px solid #263a55; border-radius: 0; background: transparent; margin: 0; }
+.home-journal .journal-search { display: flex; align-items: center; height: 48px; min-width: 0; gap: 12px; padding: 0 15px; border: 1px solid #2a3b57; border-radius: 9px; background: #101a2d; color: #8397b8; }
+.home-journal .journal-search input { width: 100%; min-width: 0; padding: 0; color: #eff5ff; font: inherit; font-size: 13px; box-shadow: none; }
+.home-journal .journal-search input::placeholder { color: #8294af; }
+.home-journal .journal-search button { display: grid; place-items: center; border: 0; background: transparent; color: #9faec6; padding: 3px; }
+.home-journal .journal-field-label { display: block; font-size: 10px; font-weight: 700; letter-spacing: .08em; color: #a3b4cf; margin-bottom: 8px; text-transform: uppercase; }
+.home-journal .journal-select-wrap { position: relative; display: flex; align-items: center; height: 48px; border: 1px solid #2a3b57; border-radius: 9px; background: #101a2d; color: #7c9dc8; }
+.home-journal .journal-select-wrap > svg:first-child { position: absolute; pointer-events: none; left: 13px; }
+.home-journal .journal-select-wrap > svg:last-child { position: absolute; pointer-events: none; right: 13px; }
+.home-journal .journal-select-wrap select { width: 100%; height: 100%; padding: 0 34px 0 38px; border: 0; border-radius: inherit; appearance: none; background: transparent; color: #dfe9fa; font: inherit; font-size: 12px; cursor: pointer; text-overflow: ellipsis; }
+.home-journal .journal-select-wrap option { background: #15223a; color: #eff5ff; }
+.home-journal .journal-tag-filter { position: relative; min-width: 0; }
+.home-journal .journal-filter-trigger { display: flex; align-items: center; gap: 9px; width: 100%; height: 48px; padding: 0 13px; border: 1px solid #2d4563; background: #172a42; color: #bcd8fa; border-radius: 9px; font: inherit; font-size: 12px; }
+.home-journal .journal-filter-trigger > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.home-journal .journal-chevron { margin-left: auto; flex: none; transition: transform .18s; }
+.home-journal .journal-filter-trigger.is-open { border-color: #2c83ff; }
+.home-journal .journal-filter-trigger.is-open .journal-chevron { transform: rotate(180deg); }
+.home-journal .journal-filter-trigger:disabled, .home-journal select:disabled, .home-journal input:disabled { opacity: .55; cursor: default; }
+.home-journal .journal-tag-menu { position: absolute; z-index: 30; top: calc(100% + 8px); right: 0; width: max(100%, 280px); max-width: min(340px, calc(100vw - 48px)); border-radius: 12px; border: 1px solid #304664; background: #132039; box-shadow: 0 20px 60px #04091699; overflow: hidden; }
+.home-journal .journal-tag-search { display: flex; align-items: center; gap: 10px; padding: 13px; border-bottom: 1px solid #263b57; color: #849bbd; }
+.home-journal .journal-tag-search input { width: 100%; min-width: 0; padding: 0; border: 0; outline: 0; background: transparent; color: #eaf2ff; font: inherit; font-size: 12px; box-shadow: none; }
+.home-journal .journal-tag-options { max-height: 240px; overflow: auto; padding: 6px; }
+.home-journal .journal-tag-option { position: relative; display: flex; align-items: center; gap: 10px; padding: 11px 9px; border-radius: 6px; color: #c2cee3; font-size: 12px; cursor: pointer; }
+.home-journal .journal-tag-option:hover { background: #1c3150; }
+.home-journal .journal-tag-option input, .label-picker .label-picker-choice input { position: absolute; width: 17px; height: 17px; margin: 0; opacity: 0; cursor: pointer; }
+.home-journal .journal-check, .label-picker .label-picker-check { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 16px; height: 16px; border: 1px solid #465d7e; border-radius: 4px; color: transparent; }
+.home-journal .journal-tag-option input:checked + .journal-check, .label-picker .label-picker-choice input:checked + .label-picker-check { border-color: #2c83ff; background: #2c83ff; color: #fff; }
+.home-journal .journal-tag-option input:focus-visible + .journal-check, .label-picker .label-picker-choice input:focus-visible + .label-picker-check { outline: 2px solid #60deee; outline-offset: 3px; }
+.home-journal .journal-menu-footer, .label-picker .label-picker-footer { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 11px 13px; border-top: 1px solid #263b57; color: #92a4c1; font-size: 10px; }
+.home-journal .journal-menu-footer button, .label-picker .label-picker-footer button { display: inline-flex; align-items: center; gap: 4px; border: 0; border-radius: 5px; background: #233e64; color: #b3d5ff; padding: 6px 8px; font: inherit; font-size: 11px; font-weight: 650; }
+.home-journal .journal-menu-empty { margin: 0; padding: 14px 8px; color: #a5b5ce; font-size: 12px; line-height: 1.6; }
+.home-journal .journal-results-bar { display: flex; align-items: center; justify-content: space-between; min-height: 55px; gap: 12px; }
+.home-journal .journal-results-bar p { margin: 0; color: #8296b7; font-size: 12px; }
+.home-journal .journal-results-bar strong { font-weight: 650; color: #d2dff4; }
+.home-journal .journal-clear { display: inline-flex; align-items: center; gap: 7px; border: 0; padding: 7px 0 7px 8px; color: #7bb7ff; background: transparent; font: inherit; font-size: 11px; }
+.home-journal .journal-selected-tags { display: flex; flex-wrap: wrap; gap: 7px; padding: 0 0 18px; }
+.home-journal .journal-selected-tags button { display: inline-flex; align-items: center; gap: 6px; padding: 6px 9px; border-radius: 6px; border: 1px solid #24546d; background: #123043; color: #74d9ea; font: inherit; font-size: 11px; }
+.home-journal .journal-loading { display: flex; align-items: center; justify-content: center; gap: 13px; min-height: 200px; color: #a4b6d0; font-size: 13px; }
+.home-journal .journal-loading .spinner { width: 20px; height: 20px; border-color: #29415e; border-top-color: #04bed7; }
+.home-journal .journal-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 45px 24px; min-height: 220px; border: 1px dashed #2e425f; border-radius: 14px; background: linear-gradient(130deg, #142036, #101b2f); color: #6aaeff; text-align: center; }
+.home-journal .journal-empty h3 { margin: 0; color: #e3edff; font-size: 19px; font-weight: 600; }
+.home-journal .journal-empty p { max-width: 390px; margin: 0; color: #92a6c5; font-size: 13px; line-height: 1.7; }
+.home-journal .journal-empty button { display: inline-flex; align-items: center; gap: 10px; margin-top: 5px; padding: 9px 14px; border: 1px solid #2f6094; border-radius: 7px; background: #193654; color: #add1ff; font: inherit; font-size: 12px; }
+.home-journal button, .label-picker button { cursor: pointer; }
+.home-journal button:focus-visible, .home-journal select:focus-visible, .home-journal a:focus-visible, .label-picker button:focus-visible { outline: 2px solid #67dceb; outline-offset: 4px; }
+.home-journal .journal-search:focus-within, .home-journal .journal-tag-search:focus-within, .label-picker .label-picker-search:focus-within { border-color: #418cde; box-shadow: 0 0 0 2px #2c83ff20; }
+
+.label-picker.label-picker { position: relative; padding: 18px; gap: 11px; background: #142036; border: 1px solid #2c3e59; border-radius: 14px; color: #e5eeff; }
+.label-picker.label-picker.is-open { z-index: 20; }
+.label-picker .label-picker-heading { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.label-picker .label-picker-title { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 650; }
+.label-picker .label-picker-title svg { color: #62a8ff; }
+.label-picker .label-picker-count { color: #889fbe; font-size: 10px; }
+.label-picker .label-picker-trigger { min-height: 45px; padding: 0 13px; border: 1px solid #344b6a; border-radius: 8px; background: #101a2d; color: #b8c8df; font: inherit; font-size: 12px; }
+.label-picker .label-picker-trigger svg { transition: transform .18s; color: #83a4cb; }
+.label-picker.is-open .label-picker-trigger svg { transform: rotate(180deg); }
+.label-picker .label-picker-menu { z-index: 30; left: 18px; right: 18px; top: 102px; border: 1px solid #365071; border-radius: 11px; background: #14233c; box-shadow: 0 18px 60px #050b1a99; }
+.label-picker .label-picker-search { padding: 13px; gap: 9px; border-color: #2a405f; color: #8fa6c5; }
+.label-picker .label-picker-search input { min-width: 0; width: 100%; padding: 0; border: 0; outline: 0; background: none; font: inherit; font-size: 12px; color: #eff5ff; box-shadow: none; }
+.label-picker .label-picker-list { max-height: 230px; padding: 5px; overflow: auto; }
+.label-picker .label-picker-option { gap: 2px; border: 0; border-radius: 6px; }
+.label-picker .label-picker-option:hover { background: #203857; }
+.label-picker .label-picker-option.on { background: #1c3455; }
+.label-picker .label-picker-choice { position: relative; display: flex; align-items: center; flex: 1; min-width: 0; gap: 10px; padding: 11px 9px; color: #bfcee3; font-size: 12px; cursor: pointer; }
+.label-picker .label-picker-choice > span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.label-picker .label-picker-option.on .label-picker-choice { color: #e2eeff; }
+.label-picker .label-picker-hash { color: #68cdda; margin-right: 3px; }
+.label-picker .label-picker-option .label-picker-delete { flex: none; display: grid; place-items: center; align-self: center; padding: 8px; margin-right: 4px; border: 0; border-radius: 5px; background: transparent; color: #7b91b3; }
+.label-picker .label-picker-option .label-picker-delete:hover { color: #ff9f9f; background: #f1757520; }
+.label-picker .label-picker-empty { padding: 14px 8px; color: #98abc6; font-size: 12px; line-height: 1.6; }
+.label-picker .label-picker-add { padding: 12px 13px; border-top: 1px solid #2a405f; background: #173450; color: #8fcdff; font: inherit; font-size: 12px; gap: 8px; text-align: left; }
+.label-picker .tag-chips { gap: 6px; min-height: 0; }
+.label-picker .tag-chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 9px; border: 1px solid #285772; border-radius: 20px; background: #133249; color: #91d7eb; font: inherit; font-size: 10px; }
+.label-picker-category .tag-chip { border-color: #345980; border-radius: 5px; background: #1c3150; color: #a8cfff; }
+.label-picker .tag-chip:hover { transform: none; border-color: #61bcd6; background: #1d405a; }
+
+@media (max-width: 1000px) {
+  .home-journal.blog-library { width: calc(100% - 72px); }
+  .home-journal .journal-tools { grid-template-columns: minmax(160px, 1fr) 180px 180px; gap: 12px; padding: 16px 0; }
+}
+@media (max-width: 800px) {
+  .home-journal.home-journal { padding-top: 64px; padding-bottom: 64px; }
+  .home-journal .journal-tools { grid-template-columns: 1fr 1fr; gap: 15px; }
+  .home-journal .journal-search { grid-column: 1 / -1; }
+  .home-journal .journal-intro { gap: 18px; align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 540px) {
+  .home-journal.home-journal { padding-top: 38px; padding-bottom: 48px; }
+  .home-journal.blog-library { width: calc(100% - 40px); }
+  .home-journal .journal-word { font-size: 34px; }
+  .home-journal .journal-description { font-size: 13px; }
+  .home-journal .journal-tools { padding: 16px 0; gap: 13px 10px; }
+  .home-journal .journal-search { height: 46px; }
+  .home-journal .journal-select-wrap select { padding-left: 12px; padding-right: 30px; font-size: 11px; }
+  .home-journal .journal-select-wrap > svg:first-child { display: none; }
+  .home-journal .journal-filter-trigger { gap: 6px; padding: 0 10px; font-size: 11px; }
+  .home-journal .journal-filter-trigger > svg:first-child { display: none; }
+  .home-journal .journal-tag-menu { min-width: 260px; }
+  .home-journal .journal-empty { padding: 35px 18px; }
+  .home-journal .journal-empty h3 { font-size: 17px; }
+  .label-picker .label-picker-menu { left: 12px; right: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-journal *, .label-picker * { scroll-behavior: auto !important; transition-duration: 0s !important; }
+  .home-journal .spinner { animation: none; }
+}

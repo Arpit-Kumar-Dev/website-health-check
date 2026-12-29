@@ -1,0 +1,39 @@
+.site-footer .site-footer-contact {
+  display: grid;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.site-footer .site-footer-contact h2 {
+  margin: 0 0 2px;
+  color: #f4f8ff;
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: -.02em;
+}
+
+.site-footer .site-footer-contact-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin: 0;
+  color: #b9c8dc;
+  font-size: 13px;
+  font-style: normal;
+  line-height: 1.7;
+}
+
+.site-footer .site-footer-contact-row svg {
+  flex: none;
+  margin-top: 2px;
+  color: #4cb7ff;
+}
+
+.site-footer a.site-footer-contact-row {
+  width: fit-content;
+  transition: color .2s;
+}
+
+.site-footer a.site-footer-contact-row:hover {
+  color: #7ddff2;
+}

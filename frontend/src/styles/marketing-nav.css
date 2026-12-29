@@ -1,0 +1,67 @@
+/* One indicator for every public route, independent of the page theme. */
+.site-header .site-desktop-nav > a.site-nav-link.is-current::after {
+  content: none;
+}
+
+.site-header .site-nav-link {
+  position: relative;
+}
+
+.site-header .site-nav-link > .site-nav-dash {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 18px;
+  height: 2px;
+  border-radius: 1px;
+  background: #55d9f9;
+  box-shadow: 0 0 10px #36bfd5;
+  opacity: 0;
+  transform: translateX(-50%) scaleX(.45);
+  transform-origin: center;
+  transition: opacity .2s ease, transform .2s ease;
+  pointer-events: none;
+}
+
+.site-header .site-nav-link.is-current,
+.site-header .site-nav-link:focus-visible {
+  color: #86eaff;
+}
+
+.site-header .site-nav-link:is(.is-current, :hover, :focus-visible) > .site-nav-dash {
+  opacity: 1;
+  transform: translateX(-50%) scaleX(1);
+}
+
+.site-header .site-nav-link:focus-visible {
+  outline: 2px solid #55d9f9;
+  outline-offset: 5px;
+  border-radius: 3px;
+}
+
+@media (max-width: 980px) {
+  .site-header .site-mobile-nav-content > .site-nav-link {
+    padding-left: 44px;
+  }
+
+  .site-header .site-mobile-nav-content > .site-nav-link > .site-nav-dash {
+    left: 14px;
+    top: calc(50% - 1px);
+    bottom: auto;
+    transform: scaleX(.45);
+  }
+
+  .site-header .site-mobile-nav-content > .site-nav-link:is(.is-current, :hover, :focus-visible) > .site-nav-dash {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header .site-nav-link > .site-nav-dash {
+    transition: none;
+  }
+}
+
+[data-motion-paused="true"] .site-header .site-nav-link > .site-nav-dash {
+  transition: none;
+}

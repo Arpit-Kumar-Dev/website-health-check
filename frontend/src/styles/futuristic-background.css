@@ -1,0 +1,131 @@
+.ap-future-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  isolation: isolate;
+  contain: paint;
+}
+.ap-future-deepfield {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 54% 500px at 85% 27%, rgb(13 84 127 / 9%), transparent 75%),
+    radial-gradient(ellipse 65% 750px at 7% 62%, rgb(28 65 154 / 11%), transparent 78%),
+    radial-gradient(ellipse 55% 600px at 95% 85%, rgb(0 138 171 / 8%), transparent 78%);
+}
+.ap-future-hero { position: absolute; inset: 0 0 auto; height: calc(var(--ap-scene-height, 940px) + 180px); overflow: hidden; }
+.ap-future-nebula { position: absolute; border-radius: 50%; will-change: transform; }
+.ap-future-nebula-cyan {
+  left: 34%; top: -180px; width: 1100px; height: 1060px;
+  background: radial-gradient(ellipse at 54% 48%, rgb(0 157 208 / 17%), rgb(7 94 163 / 10%) 33%, transparent 67%);
+  animation: ap-future-nebula-drift 18s ease-in-out infinite alternate;
+}
+.ap-future-nebula-violet {
+  left: 50%; top: 60px; width: 850px; height: 670px;
+  background: radial-gradient(ellipse at 65% 50%, rgb(91 57 183 / 14%), transparent 66%);
+  animation: ap-future-nebula-drift 22s -8s ease-in-out infinite alternate-reverse;
+}
+.ap-future-stars { position: absolute; inset: 0; display: block; width: 100%; height: 100%; opacity: .8; mask-image: linear-gradient(90deg, rgb(0 0 0 / 30%), #000 45%); }
+.ap-future-circuits { position: absolute; inset: 0; width: 100%; height: var(--ap-scene-height, 940px); opacity: .8; }
+.ap-circuit-traces { stroke: rgb(73 177 219 / 22%); stroke-width: 1; }
+.ap-circuit-pulses { stroke: #73e6f5; stroke-width: 1.7; stroke-linecap: round; opacity: .75; }
+.ap-circuit-pulses > path { stroke-dasharray: 7 93; stroke-dashoffset: 100; animation: ap-circuit-flow 10s linear infinite; }
+.ap-circuit-terminals { stroke: rgb(88 212 239 / 46%); stroke-width: 1; fill: #0a1b2c; }
+.ap-circuit-processor { stroke: rgb(89 206 238 / 34%); stroke-width: 1; }
+.ap-circuit-processor > rect:first-child { fill: rgb(16 64 89 / 22%); }
+.ap-circuit-processor > rect:nth-child(2) { fill: rgb(80 211 243 / 12%); animation: ap-chip-pulse 5s ease-in-out infinite; }
+.ap-analysis-signal { position: absolute; width: 340px; opacity: .52; }
+.ap-analysis-wave { top: calc(var(--ap-scene-height, 940px) - 156px); left: 7%; width: clamp(280px, 23vw, 490px); }
+.ap-analysis-bars { top: calc(var(--ap-scene-height, 940px) - 248px); right: 3%; width: clamp(170px, 15vw, 300px); opacity: .4; }
+.ap-analysis-caption { display: flex; align-items: center; gap: 5px; margin-bottom: 14px; color: #88c7df; font-family: var(--font, inherit); font-size: 8px; font-weight: 600; letter-spacing: .18em; }
+.ap-analysis-caption > span { margin-right: auto; }
+.ap-analysis-caption > i { width: 9px; height: 2px; background: #6dddf0; opacity: .45; }
+.ap-analysis-caption > i:last-child { opacity: .9; }
+.ap-analysis-signal > svg { display: block; width: 100%; overflow: hidden; }
+.ap-analysis-grid { stroke: rgb(95 183 219 / 17%); stroke-width: .7; }
+.ap-analysis-line { stroke: #45a7c8; stroke-width: 1.1; stroke-linecap: round; stroke-linejoin: round; }
+.ap-analysis-line-pulse { stroke: #a0f7ff; stroke-width: 2; stroke-dasharray: 16 84; animation: ap-circuit-flow 7s linear infinite; }
+.ap-analysis-scan { stroke: #79e0ef; stroke-width: 1; opacity: .45; animation: ap-analysis-scan 7s linear infinite; }
+.ap-analysis-bar { fill: #51b8d3; opacity: .58; transform-box: fill-box; transform-origin: center bottom; animation: ap-analysis-level 4s ease-in-out infinite alternate; }
+.ap-analysis-baseline { stroke: rgb(96 199 225 / 45%); stroke-width: 1; }
+.ap-future-aurora { position: absolute; inset: -30px -5% auto; width: 110%; height: calc(var(--ap-scene-height, 940px) + 80px); animation: ap-future-ribbon-drift 16s ease-in-out infinite alternate; }
+.ap-future-engine { position: absolute; left: 76%; top: calc(var(--ap-scene-height, 940px) * .44); width: 790px; height: 790px; transform: translate(-50%, -50%); perspective: 1100px; }
+.ap-future-core {
+  position: absolute; inset: 9%; border-radius: 50%;
+  background: radial-gradient(ellipse, rgb(31 199 255 / 14%), rgb(4 144 205 / 5%) 43%, transparent 68%);
+  animation: ap-future-core-breathe 7s ease-in-out infinite alternate;
+}
+.ap-future-orbit { position: absolute; inset: 0; border-radius: 50%; transform-style: preserve-3d; }
+.ap-future-orbit-one { transform: rotate(-23deg) rotateX(56deg); }
+.ap-future-orbit-two { inset: 7%; transform: rotate(28deg) rotateX(38deg); }
+.ap-future-orbit-three { inset: 14%; transform: rotate(-51deg) rotateX(60deg); }
+.ap-future-orbit-four { inset: -8%; transform: rotate(9deg) rotateX(24deg); opacity: .4; }
+.ap-future-orbit-track {
+  position: absolute; inset: 0; border: 1px solid rgb(53 193 238 / 22%); border-radius: inherit;
+  box-shadow: 0 0 25px rgb(0 157 241 / 3%), inset 0 0 25px rgb(0 157 241 / 3%);
+  animation: ap-future-orbit-spin 42s linear infinite;
+}
+.ap-future-orbit-track::before {
+  content: ""; position: absolute; inset: -2px; border-radius: inherit;
+  background: conic-gradient(from 10deg, transparent 55%, rgb(20 144 243 / 10%) 76%, rgb(47 227 245 / 80%) 94%, transparent 96%);
+  mask: radial-gradient(closest-side, transparent calc(100% - 2px), #000 calc(100% - 1px), #000 calc(100% - .5px), transparent 100%);
+}
+.ap-future-orbit-track > i {
+  position: absolute; top: 4.4%; left: 71%; display: block; width: 5px; height: 5px; border-radius: 50%;
+  background: #93f5ff; box-shadow: 0 0 9px #1cc4ff, 0 0 24px rgb(28 196 255 / 70%);
+}
+.ap-future-orbit-two .ap-future-orbit-track { border-color: rgb(41 139 236 / 24%); animation-duration: 57s; animation-direction: reverse; }
+.ap-future-orbit-two .ap-future-orbit-track::before { opacity: .6; }
+.ap-future-orbit-three .ap-future-orbit-track { border-style: dashed; border-color: rgb(91 169 246 / 22%); animation-duration: 68s; }
+.ap-future-orbit-three .ap-future-orbit-track > i { background: #a196ff; box-shadow: 0 0 12px #8c6bff; }
+.ap-future-orbit-four .ap-future-orbit-track { border-color: rgb(81 144 219 / 20%); animation-duration: 90s; animation-direction: reverse; }
+.ap-future-orbit-four .ap-future-orbit-track::before { opacity: .4; }
+.ap-future-reticle { position: absolute; left: 50%; top: 50%; width: 810px; height: 1px; transform: translate(-50%, -50%) rotate(-23deg); background: linear-gradient(90deg, transparent, rgb(47 148 229 / 15%) 25%, rgb(85 214 250 / 30%) 52%, rgb(47 148 229 / 15%) 75%, transparent); }
+.ap-future-reticle-two { width: 630px; transform: translate(-50%, -50%) rotate(66deg); opacity: .5; }
+.ap-future-horizon { position: absolute; top: calc(var(--ap-scene-height, 940px) - 152px); left: 8%; right: -20%; height: 1px; background: linear-gradient(90deg, transparent, rgb(45 160 230 / 7%) 30%, rgb(61 207 244 / 34%) 65%, transparent); box-shadow: 0 0 22px rgb(29 186 235 / 12%); }
+.ap-future-floor { position: absolute; top: calc(var(--ap-scene-height, 940px) - 150px); left: -35%; width: 170%; height: 390px; overflow: hidden; perspective: 400px; opacity: .33; mask-image: linear-gradient(transparent, #000 10%, #000 45%, transparent 94%); }
+.ap-future-grid { position: absolute; inset: 0; transform: rotateX(63deg); transform-origin: center top; }
+.ap-future-grid > div { position: absolute; top: -60px; left: 0; width: 100%; height: 1100px; background-image: linear-gradient(rgb(39 141 199 / 35%) 1px, transparent 1px), linear-gradient(90deg, rgb(39 141 199 / 35%) 1px, transparent 1px); background-size: 68px 60px; animation: ap-future-grid-travel 9s linear infinite; }
+.ap-future-vignette { position: absolute; inset: 0; background: linear-gradient(90deg, rgb(5 11 23 / 28%), transparent 58%), linear-gradient(0deg, #050b17 0%, transparent 21%); }
+
+.ap-future-background.is-still *, .ap-future-background[data-ambient-active="false"] * { animation-play-state: paused !important; }
+@keyframes ap-future-orbit-spin { to { transform: rotate(360deg); } }
+@keyframes ap-future-grid-travel { to { transform: translate3d(0, 60px, 0); } }
+@keyframes ap-future-nebula-drift { from { transform: translate3d(-30px, -12px, 0) scale(1); } to { transform: translate3d(30px, 22px, 0) scale(1.1); } }
+@keyframes ap-future-ribbon-drift { from { transform: translate3d(0, -12px, 0) rotate(-1deg); opacity: .68; } to { transform: translate3d(-16px, 10px, 0) rotate(1deg); opacity: 1; } }
+@keyframes ap-future-core-breathe { from { transform: scale(.9); opacity: .65; } to { transform: scale(1.08); opacity: 1; } }
+@keyframes ap-circuit-flow { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+@keyframes ap-chip-pulse { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+@keyframes ap-analysis-scan { from { transform: translateX(0); } to { transform: translateX(340px); } }
+@keyframes ap-analysis-level { from { transform: scaleY(.48); opacity: .38; } to { transform: scaleY(1); opacity: .8; } }
+
+@media (min-width: 1700px) { .ap-future-engine { left: 71%; width: clamp(860px, 49vw, 1450px); height: clamp(860px, 49vw, 1450px); } .ap-analysis-wave { top: calc(var(--ap-scene-height, 940px) - 200px); } }
+@media (max-width: 1100px) {
+  .ap-future-engine { left: 80%; width: 700px; height: 700px; }
+  .ap-future-nebula-cyan { left: 10%; }
+  .ap-analysis-wave { left: 4%; width: 280px; }
+  .ap-analysis-bars { right: -40px; width: 170px; opacity: .28; }
+}
+@media (max-width: 800px) {
+  .ap-future-circuits { width: 180%; left: -40%; opacity: .55; }
+  .ap-analysis-wave { top: calc(var(--ap-scene-height, 1240px) - 120px); left: 7%; width: 260px; opacity: .4; }
+  .ap-analysis-bars { display: none; }
+  .ap-future-engine { left: 58%; top: calc(var(--ap-scene-height, 1240px) * .66); width: 770px; height: 770px; opacity: .7; }
+  .ap-future-nebula-cyan { left: -30%; top: 220px; width: 1100px; }
+  .ap-future-nebula-violet { left: -10%; top: 380px; }
+  .ap-future-aurora { width: 160%; left: -35%; opacity: .6; }
+  .ap-future-horizon { left: -30%; }
+  .ap-future-vignette { background: linear-gradient(0deg, #050b17 0%, transparent 20%), linear-gradient(90deg, rgb(5 11 23 / 15%), transparent); }
+}
+@media (max-width: 480px) {
+  .ap-future-engine { width: 650px; height: 650px; }
+  .ap-future-stars { opacity: .5; }
+  .ap-future-orbit-four { display: none; }
+  .ap-circuit-pulses > path:nth-child(even) { display: none; }
+  .ap-analysis-wave { width: 225px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ap-future-background * { animation: none !important; will-change: auto; }
+}
